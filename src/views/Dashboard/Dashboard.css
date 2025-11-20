@@ -1,0 +1,8 @@
+.movie-grid {
+    display: flex;
+    max-height: 400px;
+    overflow-y: scroll;
+    flex-wrap: wrap;
+    row-gap: 40px;
+    column-gap: 30px;
+}
